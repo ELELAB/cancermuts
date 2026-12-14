@@ -10,6 +10,14 @@ The project uses [Semantic Versioning](https://semver.org/): `MAJOR.MINOR.PATCH`
 ### Changed
 ### Fixed
 
+## [2.2.2] - 2026-12-14
+
+### Added
+- Added optional `enst_id` argument to `UniProt.get_sequence()` to specify the Ensembl transcript used for COSMIC and local REVEL filtering.
+- Added a warning when multiple Ensembl transcript IDs are found, while retaining selection of the first.
+### Changed
+### Fixed
+
 ## [2.2.1] - 2026-11-05
 
 ### Added
